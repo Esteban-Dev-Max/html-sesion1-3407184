@@ -4,8 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        /*reseteo de estilos por defecto*/
+
+        *{
+          margin: 0;
+          padding: 0;
+        }
+
+        body{
+            background-color: lightgray;
+        }
+
+        .papa{
+            display:block;
+            width: 500px;
+            height: 400px;
+            background-color: red;
+        }
+
+        .hijo{
+            display:block;
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+        }
+
+    </style>
 </head>
 <body>
-    <div></div>
+    <div class="papa">
+        <div class="hijo"></div>
+    </div>
 </body>
 </html>
