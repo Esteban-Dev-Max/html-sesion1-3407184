@@ -16,25 +16,57 @@
             background-color: lightgray;
         }
 
-        .papa{
-            display:block;
+        .papa{            
+            display: block;
+            margin: 100px;
+            padding: 50px 30px 40px 20px;
             width: 500px;
-            height: 400px;
-            background-color: red;
-        }
+            height: auto;
+            background-color: rgb(168, 168, 168);
+            border-top-style: double;
+            border-top-width: 10px;
+            border-top-color: goldenrod;
+            border-right-style: dashed;
+            border-right-color: purple;
+            border-right-width: 10px;
+            border-bottom-style: solid;
+            border-bottom-color: cyan;
+            border-bottom-width: 5px;
+            border-left-style: solid;
+            border-left-color: blue;
+            border-left-width: 10px;
+}
+        
 
         .hijo{
             display:block;
             width: 200px;
             height: 200px;
+            padding-top: 50px;
+            padding-left: 50px;
+            padding-bottom: 50px;
+            padding-right: 50px;
             background-color: blue;
+            border: black solid 5px;
+            background-color: rgb(red, green, blue);
+        }
+
+        .hijo1{
+            margin-left: 20px auto 50px auto;
+            margin-right: auto;
+        }
+
+        .hijo2{
+            margin-left: 20px auto 50px auto;
+            margin-right: auto;
         }
 
     </style>
 </head>
 <body>
     <div class="papa">
-        <div class="hijo"></div>
+        <div class="hijo hijo1">soy el hijo 1</div>
+        <div class="hijo hijo2">soy el hijo 2</div>
     </div>
 </body>
 </html>
